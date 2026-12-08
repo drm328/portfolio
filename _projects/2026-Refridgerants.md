@@ -6,7 +6,7 @@ technologies:
   - Saturated Mixture Tables 
 featured: false   # change to true to always show this project on your home page
 image: /assets/images/HomeworK 11.pdf
-imagealt: Wriitten work of the quantities between the two refridgerants 
+imagealt: Written work of the quantities between the two refrigerants 
 ---
 
 > **R-134a and R-1234yf* Replace all of it with your own project. The Latin text below is
