@@ -9,6 +9,6 @@ image: /assets/images/2026-Refridgerantspic1.jpg
 imagealt: Wriiten work of the quantities between the two refridgerants 
 ---
 
-> 📄 **2026-Refridgerants* Replace all of it with your own project. The Latin text below is
+> **R-134a and R-1234yf* Replace all of it with your own project. The Latin text below is
 > filler, here to show what a finished page looks like.
 
