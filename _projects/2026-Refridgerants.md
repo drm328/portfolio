@@ -5,7 +5,10 @@ description: Comparing Refrigerants 134a and 1234yf
 technologies:
   - Saturated Mixture Tables 
 featured: false   # change to true to always show this project on your home page
-image: /assets/images/
+image: /assets/images/ <div align="center">
+    <img src="assets/images/project1.jpg" width="45%">
+    <img src="assets/images/project2.jpg" width="45%">
+</div>
 imagealt: Written work of the quantities between the two refrigerants 
 ---
 
